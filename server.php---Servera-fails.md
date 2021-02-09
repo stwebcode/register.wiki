@@ -1,5 +1,5 @@
 
-# `server.php` ir fails kas saņem un apstrādā pieprasījumus (requests) no klientiem.
+# `server.php` ir fails, kas saņem un apstrādā pieprasījumus (requests) no klientiem.
 
 
 ## `ErrorType` klase
@@ -21,7 +21,7 @@ out($message, bool $is_error=false, string $type=ErrorType::NONE)
 
 ### Funkcijas parametru izskaidrošana:
 
-* `$message` - Teksts vai array kas tiks izvadīts klientam
+* `$message` - Teksts vai array, kas tiks izvadīts klientam
 * `$is_error` - Boolean ar kuru var kontrolēt vai izvade ir parasts ziņojums vai kļūdas ziņojums. Šo parametru vajag pārveidot par `true` ja tiek izvadīta kļūda.
 * `$type` - ErrorType klases variable, kas nosaka kāda tipa kļūda šī ir. Šo parametru jāizmanto tikai tad ja `$is_error` parametrs ir `true`.
 
