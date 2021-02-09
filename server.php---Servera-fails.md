@@ -1,5 +1,5 @@
 
-# `server.php` ir fails, kas saņem un apstrādā pieprasījumus (requests) no klientiem.
+# server.php ir fails, kas saņem un apstrādā pieprasījumus (requests) no klientiem.
 
 
 ## `ErrorType` klase
