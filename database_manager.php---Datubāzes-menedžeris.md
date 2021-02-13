@@ -10,8 +10,8 @@ Inicializējot klase, tā vispirms iegūst datus no `config.php` un tad izveido 
 ## `public get_user(string $username) -> User`
 Šī publiskā funkcija mēģina saņemt datus no datubāzes, izmantojot `$username` kā atslēgu. Ja lietotājs netiek atrasts, funkcija atgriež `false`, tomēr ja lietotājs tiek atrasts, tad funkcija atgriež lietotāja datus.
 
-## `public check_username(string $username) -> array(bool, id)`
-Šī funkcija pārbauda vai lietotājvārds ir derīgs pēc drošības principiem kā arī vai šis lietotājvārds jau eksistē datubāzē. Neveiksmīgas pārbaudes gadījumā, funkcija atgriež `array()` kur pirmais index būs `false`, bet otrais norādīs error ziņojuma ID (šis ID nav nekur globāli sarakstīti ar ziņojumiem). Veiksmīgas pārbaudes gadījumā funkcija atgriež `array()`, kur pirmais index ir `true`.
+## `public check_username(string $username) -> array('success' => bool, 'error_id' => int)`
+Šī funkcija pārbauda vai lietotājvārds ir derīgs pēc drošības principiem kā arī vai šis lietotājvārds jau eksistē datubāzē. Neveiksmīgas pārbaudes gadījumā, funkcija atgriež `array()` kur pirmais index `success` būs `false`, bet otrais, `error_id`, norādīs error ziņojuma ID (šis ID nav nekur globāli sarakstīti ar ziņojumiem). Veiksmīgas pārbaudes gadījumā funkcija atgriež `array()`, kur pirmais index `success` ir `true`, bet `error_id` tiek atgriezts kā `0`.
 
 ## `public check_password(string $password) -> array(bool, id)`
 Šī funkcija pārbauda vai parole ir derīga pēc drošības principiem. Neveiksmīgas pārbaudes gadījumā, funkcija atgriež `array()` kur pirmais index būs `false`, bet otrais norādīs error ziņojuma ID (šis ID nav nekur globāli sarakstīti ar ziņojumiem). Veiksmīgas pārbaudes gadījumā funkcija atgriež `array()`, kur pirmais index ir `true`.
